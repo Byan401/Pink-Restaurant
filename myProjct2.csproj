@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{36101106-DCEF-493D-B674-A16E74202D61}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>myProjct2</RootNamespace>
+    <AssemblyName>myProjct2</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="homepage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="homepage.Designer.cs">
+      <DependentUpon>homepage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="homepage.resx">
+      <DependentUpon>homepage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\restaurantlogo.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Black Chef Flat Illustrative Restaurant Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Brown Culinary Hunter Food Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Brown Culinary Hunter Food Logo %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Brown Culinary Hunter Food Logo %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Brown Culinary Hunter Food Logo %283%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Brown Culinary Hunter Food Logo %284%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Brown Culinary Hunter Food Logo %285%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Brown Culinary Hunter Food Logo %286%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Brown Culinary Hunter Food Logo %287%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Brown Culinary Hunter Food Logo %288%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Brown Culinary Hunter Food Logo %289%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Brown Culinary Hunter Food Logo %2810%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Orange Red Fried Chicken Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Black Organic Aesthetic Simple Food Menu Instagram Story.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Orange Red Fried Chicken Logo1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Brown Modern Fried Rice Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Brown Modern Fried Rice Logo1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Brown Modern Fried Rice Logo2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Maroon Minimalist Ramen and Pasta Noodle Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Brown Yellow Minimalist Boiled Noodles Special Instagram Story.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\boiledphoto.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Red minimalist seafood logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Red minimalist seafood logo %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Black and White Flat Illustrative Food Place Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Brown Photo Coffee Quote Poster.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Black and Green Tea House Cafe Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Beige Brown Simple Illustration Thai Tea Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Beige Brown Simple Illustration Thai Tea Logo %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Beige Brown Simple Illustration Thai Tea Logo %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Beige Brown Simple Illustration Thai Tea Logo %281%291.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Brown Pink Illustrated Tropical Drinks Cocktail Bar Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Black and Yellow Cute Drink Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Red White Simple Pudding Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Orange Playful Milkshake Instagram Post.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Brown Minimalist Illustrative Cake Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Brown Minimalist Illustrative Cake Logo %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\White and Red Round Fitness Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\White and Red Round Fitness Logo %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\White and Red Round Fitness Logo %282%29.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
